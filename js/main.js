@@ -45,6 +45,9 @@
 
   $$('.fila-b').forEach(b => b.addEventListener('click', () => { const v = !b.classList.contains('on'); $$('.fila-b.on').forEach(x => x.classList.remove('on')); b.classList.toggle('on', v); }));
 
+  function encuadrar(b) { const g = b.querySelector('.globo'); if (!g) return; const r = b.getBoundingClientRect(), w = g.offsetWidth, cx = r.left + r.width / 2, m = 12; let dx = 0; if (cx - w / 2 < m) dx = m - (cx - w / 2); else if (cx + w / 2 > innerWidth - m) dx = innerWidth - m - (cx + w / 2); g.style.setProperty('--gx', Math.round(dx) + 'px'); }
+  $$('.mano-b, .fila-b').forEach(b => { b.addEventListener('pointerenter', () => encuadrar(b)); b.addEventListener('click', () => encuadrar(b)); });
+
   /* ---------- WOW: la torre ---------- */
   const TORRES = [
     { id: 'pereza', n: 'Torre Pereza', f: 'PEREZA', p: 60000, it: [
@@ -169,7 +172,8 @@
   const pasos = $$('.paso');
   // hojas de alto fijo: una sección larga se parte en hojas y Anterior/Siguiente recorre hojas y secciones
   let hoja = 0;
-  const porHoja = panel => { const doble = innerWidth >= 1000 && ['vinos', 'cervezas'].includes(panel.querySelector('.kit-item')?.dataset.cat); return innerWidth >= 1000 ? (doble ? 14 : innerHeight < 760 ? 5 : 6) : (innerHeight < 800 ? 4 : 5); };
+  const maxHoja = () => innerWidth >= 1000 ? Math.max(4, Math.min(7, Math.floor((innerHeight - 250) / 78))) : Math.max(3, Math.min(6, Math.floor((innerHeight - 330) / 120)));
+  const porHoja = panel => { const n = $$('.kit-item', panel).length, m = maxHoja(); return Math.ceil(n / Math.ceil(n / m)); };
   function activo() { return $$('.kit-carta__panel', carta).find(p => !p.hidden); }
   function hojas() { const p = activo(); if (!p) return 1; return Math.max(1, Math.ceil($$('.kit-item', p).length / porHoja(p))); }
   // todas las hojas miden lo mismo: se mide la más alta de toda la carta y se reserva ese alto
@@ -197,8 +201,9 @@
     if (hoja + d >= 0 && hoja + d < hojas()) { hoja += d; pintarHoja(); }
     else { const n = tabs[i + d]; if (!n) return; n.click(); n.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); if (d < 0) { hoja = hojas() - 1; pintarHoja(); } }
     estadoPasos();
-    const top = $('.carta__hoja').getBoundingClientRect().top; if (top < 0) scrollBy({ top: top - 20, behavior: 'smooth' });
+    alinearCarta();
   }));
+  function alinearCarta() { const tabs = $('.kit-tabs', carta); if (!tabs) return; const top = (innerWidth >= 1000 ? $('.carta__cuerpo') : tabs).getBoundingClientRect().top - (innerWidth >= 1000 ? 24 : 12); if (Math.abs(top) > 8) scrollBy({ top, behavior: 'smooth' }); }
   let anchoPrev = innerWidth; addEventListener('resize', () => { if (innerWidth !== anchoPrev) { anchoPrev = innerWidth; fijarAlto(); pintarHoja(); estadoPasos(); } });
   carta.addEventListener('click', e => { if (e.target.closest('.kit-tab')) { hoja = 0; setTimeout(() => { pintarHoja(); estadoPasos(); }, 0); fotoVacia(); } });
   document.addEventListener('kit:carta', () => { hoja = 0; document.fonts.ready.then(() => { fijarAlto(); pintarHoja(); estadoPasos(); }); fotoVacia(); });
@@ -210,7 +215,7 @@
     cancelAnimationFrame(rafF); rafF = requestAnimationFrame(() => {
       const n = it.querySelector('.it__n')?.textContent || '';
       if (it.dataset.photo) { if (fimg.getAttribute('src') !== it.dataset.photo) { fimg.hidden = true; fimg.onload = () => { fimg.hidden = false; marco.classList.add('con'); }; fimg.src = it.dataset.photo; } else { fimg.hidden = false; marco.classList.add('con'); } fcap.textContent = n; }
-      else { fimg.hidden = true; marco.classList.remove('con'); fcap.textContent = n + ': sin foto todavía'; }
+      else { fimg.hidden = true; marco.classList.remove('con'); fcap.textContent = n; }
     });
   });
   /* visor (foto completa, sin scroll) */
@@ -239,5 +244,9 @@
   /* ---------- reservá fijo: aparece pasando el hero ---------- */
   const fijo = $('.reservar-fijo'), hero = $('.heroB');
   new IntersectionObserver(([e]) => { fijo.classList.toggle('ver', !e.isIntersecting); H.classList.toggle('en-hero', e.isIntersecting); }, { threshold: .1 }).observe(hero);
-  new IntersectionObserver(([e]) => H.classList.toggle('en-torre', e.isIntersecting && innerWidth < 900), { threshold: .25 }).observe($('.torre__obj'));
+  new IntersectionObserver(([e]) => H.classList.toggle('en-torre', e.isIntersecting), { threshold: .2 }).observe($('.torre__pie'));
+  new IntersectionObserver(([e]) => H.classList.toggle('en-pie', e.isIntersecting), { threshold: 0 }).observe($('.credito'));
+  new IntersectionObserver(([e]) => H.classList.toggle('en-pasos', e.isIntersecting), { threshold: 0 }).observe($('.carta__pasos'));
+  new IntersectionObserver(es => es.forEach(e => H.classList.toggle('en-rojo', e.isIntersecting)), { rootMargin: '-80% 0px 0px 0px' }).observe($('.eventos'));
+  new IntersectionObserver(es => es.forEach(e => H.classList.toggle('en-rojo-arriba', e.isIntersecting)), { rootMargin: '0px 0px -88% 0px' }).observe($('.eventos'));
 })();

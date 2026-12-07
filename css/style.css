@@ -140,18 +140,18 @@ html.abre .mano{transition:translate .6s var(--apila);transition-delay:calc(.35s
 .torre__hits{position:absolute;inset:0}
 .hit{position:absolute;left:50%;transform:translateX(-50%);border:0;background:none;padding:0;border-radius:50%;min-height:44px}
 .hit:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
-.ficha{position:absolute;z-index:3;left:50%;width:min(300px,86%);height:112px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;
+.ficha{position:absolute;z-index:3;left:50%;width:min(340px,96%);height:156px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;align-items:center;
   background:var(--tinta);color:var(--servilleta);border-radius:16px;padding:12px 38px 12px 12px;box-shadow:0 18px 36px -12px rgba(0,0,0,.5);
   transform:translate(-50%,-100%);animation:ficha .32s var(--apila);pointer-events:none}
 .ficha__x{pointer-events:auto}
 .ficha::after{content:"";position:absolute;left:50%;bottom:-9px;width:18px;height:18px;background:var(--tinta);transform:translateX(-50%) rotate(45deg);border-radius:3px}
 @keyframes ficha{from{opacity:0;transform:translate(-50%,-80%) scale(.85)}}
-.ficha__foto{width:84px;height:84px;border-radius:12px;overflow:hidden;background:#3a3532}
+.ficha__foto{width:76px;height:76px;border-radius:12px;overflow:hidden;background:#3a3532}
 .ficha__foto img,.ficha__foto svg{width:100%;height:100%;object-fit:cover}
 .ficha__foto svg{background:var(--servilleta);color:var(--rojo);padding:6px}
 .ficha__txt{min-width:0}
-.ficha__n{margin:0;font:800 17px/1.1 var(--t);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ficha__d{margin:4px 0 0;font-size:14px;line-height:1.35;color:#e3dccd;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;height:2.7em}
+.ficha__n{margin:0;font:800 17px/1.12 var(--t);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ficha__d{margin:4px 0 0;font-size:14px;line-height:1.35;color:#e3dccd;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .ficha__piso{margin:4px 0 0;font:700 12px/1 var(--c);letter-spacing:.06em;text-transform:uppercase;color:#d9a3a4}
 .ficha__x{position:absolute;top:4px;right:4px;width:34px;height:34px;border:0;background:none;color:var(--servilleta);font-size:24px;line-height:1}
 .invita{position:absolute;left:4%;top:34%;transform:rotate(-8deg);transform:translateX(-50%);margin:0;font:400 24px/1 var(--s);color:var(--rojo);white-space:nowrap;
@@ -258,7 +258,7 @@ html.abre .mano{transition:translate .6s var(--apila);transition-delay:calc(.35s
 .paso{min-height:48px;padding:10px 16px;border:0;background:var(--tinta);color:var(--servilleta);font:800 15px var(--t);letter-spacing:.04em;border-radius:0}
 .paso[disabled]{opacity:.35;cursor:default}
 .carta__qr{font:700 15px var(--c);color:var(--rojo);text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
-@media (max-width:520px){.paso span{display:none}.paso{min-width:52px}}
+@media (max-width:520px){.paso span{display:none}.paso{min-width:52px}.carta__pasos{display:grid;grid-template-columns:auto minmax(0,1fr) auto;flex-wrap:nowrap}.carta__qr{justify-content:center;text-align:center;font-size:14px;line-height:1.3}}
 @media (min-width:1000px){
   .carta__cuerpo{grid-template-columns:minmax(0,1fr) 280px;gap:40px;align-items:start}
   .carta .kit-carta{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px;align-items:start}
@@ -368,3 +368,24 @@ html.en-hero .kit-demo-pill,html.en-torre .kit-demo-pill,html.pop-abierto .kit-d
 .carta .kit-item.it.fuera{display:none}
 @media (min-width:1000px) and (max-height:760px){.carta__cab{margin-bottom:14px}.carta__sello{width:48px;height:48px}.carta .kit-item.it{padding:12px 0}.carta__marco{width:240px;height:240px}}
 @media (max-width:640px){.carta{padding-block:44px}.carta__hoja{padding:24px 18px}.carta__sello{width:44px;height:44px}.it__d{font-size:14.5px}.carta .kit-item.it{padding:12px 0;gap:12px}}
+
+@media (min-width:900px){.ficha{width:400px;height:170px;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 40px 14px 14px}.ficha__foto{width:104px;height:104px}.ficha__n{font-size:20px}.ficha__d{font-size:15px}}
+/* torre en pantallas bajas */
+@media (min-width:900px){.torre{padding-block:clamp(36px,6vh,100px)}.torre__wrap{width:min(100%,calc((min(100svh,960px) - 150px) * .6818))}}
+@media (max-width:899px){.invita{left:0;right:auto;top:3%;transform:rotate(-6deg)}}
+/* fijos según la sección */
+html.en-torre .reservar-fijo,html.en-pie .reservar-fijo,html.en-pie .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(140%)}
+html.en-torre .kit-demo-pill,html.en-pasos .kit-demo-pill{opacity:0;pointer-events:none}
+html.en-pasos .reservar-fijo{opacity:0;pointer-events:none;transform:translateY(140%)}
+html.en-rojo .reservar-fijo{background:var(--servilleta);color:var(--rojo);box-shadow:0 4px 0 #c8bfa9,0 10px 24px -6px rgba(0,0,0,.4)}
+html.en-rojo-arriba .palillo-nav__flag{background:var(--servilleta);color:var(--rojo)}
+.palillo-nav__flag,.reservar-fijo{transition:background .3s,color .3s,transform .4s var(--apila),opacity .3s}
+.pie{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+/* globos que no se salen */
+.globo{margin-left:var(--gx,0px)}
+/* reserva del kit con la marca */
+.kit-pop--resv button[type="submit"],.kit-pop--resv .kit-btn--primary{position:relative;border-radius:4px!important;font-family:var(--t)!important;font-weight:800!important;letter-spacing:.03em;box-shadow:0 4px 0 var(--rojo2)}
+.kit-pop--resv .kit-pop__head h2,.kit-pop--resv .kit-pop__title{font-family:var(--s)!important;font-weight:400!important;color:var(--rojo);font-size:34px!important;text-transform:none!important;letter-spacing:0!important}
+/* carta: foto vacía con la mano del afiche */
+.carta__marco .mano-vacia{display:none}
+@media (min-width:1000px){.carta__marco{position:relative}.carta__marco:not(.con) .mano-vacia{display:block;position:absolute;inset:14px;width:auto;height:auto;background:#f6f1e6;border-radius:50%;padding:16% 18% 10%;color:var(--rojo)}}

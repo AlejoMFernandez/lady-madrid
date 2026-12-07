@@ -26,7 +26,7 @@
 <link rel="preload" href="fonts/damion-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fuentes.css?v=1">
 <link rel="stylesheet" href="kit/kit.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -171,15 +171,15 @@
       <p class="carta__sub">Tocá una sección. Los platos con <i class="punto" aria-label="foto"></i> tienen foto.</p>
     </header>
     <div class="carta__cuerpo">
-      <div class="carta__lista" data-kit="carta" data-kit-pedir="false"></div>
+      <div class="carta__lista" data-kit="carta" data-kit-pedir="false" data-kit-categorias="tapas,pintxos,quesos,huevos,principales,postres"></div>
       <figure class="carta__foto" aria-hidden="true">
-        <div class="carta__marco"><img alt="" width="360" height="360" hidden></div>
+        <div class="carta__marco"><svg class="mano-vacia" viewBox="0 0 166 244" aria-hidden="true"><use href="#m-queso"/></svg><img alt="" width="360" height="360" hidden></div>
         <figcaption>Pasá el mouse por un plato</figcaption>
       </figure>
     </div>
     <div class="carta__pasos">
       <button type="button" class="paso" data-paso="-1">← <span>Anterior</span></button>
-      <a class="carta__qr" href="carta/">Ver la carta completa</a>
+      <a class="carta__qr" href="carta/">Carta completa con bebidas y vinos</a>
       <button type="button" class="paso" data-paso="1"><span>Siguiente</span> →</button>
     </div>
   </div>
@@ -261,7 +261,7 @@
   <figure><img alt=""><figcaption></figcaption></figure>
 </div>
 
-<script src="js/main.js?v=1" defer></script>
+<script src="js/main.js?v=2" defer></script>
 <script type="module">
   import { initKit } from './kit/kit.js?v=1';
   const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -271,8 +271,10 @@
     const foto = p.foto ? `<button type="button" class="ver-foto" data-foto="${ctx.asset(p.foto)}" data-nombre="${esc(p.nombre)}">Ver foto</button>` : '';
     return `<div class="it__txt"><h3 class="it__n">${esc(p.nombre)}${p.foto ? '<i class="punto" aria-hidden="true"></i>' : ''}</h3>${p.descripcion ? `<p class="it__d">${esc(p.descripcion)}</p>` : ''}</div><div class="it__side"><p class="it__p">${precios}</p>${foto}</div>`;
   };
+  import { sembrar } from './js/semilla.js?v=2';
   window.kit = await initKit({ config: 'cliente.json', carta: { template: tpl, itemClass: 'it', pedir: false }, imagenes: { lqip: 'img/lqip.json' }, badge: true });
   document.dispatchEvent(new Event('lm:kit'));
+  sembrar(window.kit.store, window.kit.config);
 </script>
 </body>
 </html>

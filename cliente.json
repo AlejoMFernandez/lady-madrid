@@ -152,8 +152,16 @@
     "nombre": "Cervezas y tragos"
    },
    {
-    "id": "vinos",
-    "nombre": "Vinos"
+    "id": "tintos",
+    "nombre": "Vinos tintos"
+   },
+   {
+    "id": "rosados",
+    "nombre": "Rosados"
+   },
+   {
+    "id": "blancos",
+    "nombre": "Blancos y naranjo"
    },
    {
     "id": "bebidas",
@@ -957,7 +965,7 @@
    },
    {
     "id": "copa",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Copa de vino",
     "descripcion": "",
     "precio": 9000,
@@ -966,7 +974,7 @@
    },
    {
     "id": "carrascal-malbec",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Carrascal",
     "descripcion": "Malbec",
     "precio": 26000,
@@ -975,7 +983,7 @@
    },
    {
     "id": "serbal-pinot",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Serbal",
     "descripcion": "Pinot",
     "precio": 27500,
@@ -984,7 +992,7 @@
    },
    {
     "id": "zorzal-cabernet-sauvignon",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Zorzal",
     "descripcion": "Cabernet Sauvignon",
     "precio": 28000,
@@ -993,7 +1001,7 @@
    },
    {
     "id": "turbio-pinot",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Turbio",
     "descripcion": "Pinot",
     "precio": 32700,
@@ -1002,7 +1010,7 @@
    },
    {
     "id": "turbio-garnacha",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Turbio",
     "descripcion": "Garnacha",
     "precio": 32700,
@@ -1011,7 +1019,7 @@
    },
    {
     "id": "mikron-malbec",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Mikron",
     "descripcion": "Malbec",
     "precio": 32700,
@@ -1020,7 +1028,7 @@
    },
    {
     "id": "mikron-criolla",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Mikron",
     "descripcion": "Criolla",
     "precio": 32700,
@@ -1029,7 +1037,7 @@
    },
    {
     "id": "punta-de-flechas-malbec",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Punta de Flechas",
     "descripcion": "Malbec",
     "precio": 32700,
@@ -1038,7 +1046,7 @@
    },
    {
     "id": "yanai-malbec-garnacha",
-    "categoria": "vinos",
+    "categoria": "tintos",
     "nombre": "Yanai",
     "descripcion": "Malbec / Garnacha",
     "precio": 45000,
@@ -1047,7 +1055,7 @@
    },
    {
     "id": "punta-de-flechas-rosado",
-    "categoria": "vinos",
+    "categoria": "rosados",
     "nombre": "Punta de Flechas",
     "descripcion": "Rosado",
     "precio": 27900,
@@ -1056,7 +1064,7 @@
    },
    {
     "id": "indama-rosado-exotico",
-    "categoria": "vinos",
+    "categoria": "rosados",
     "nombre": "Indama",
     "descripcion": "Rosado exótico",
     "precio": 28000,
@@ -1065,7 +1073,7 @@
    },
    {
     "id": "jijiji-clarete",
-    "categoria": "vinos",
+    "categoria": "rosados",
     "nombre": "Jijiji",
     "descripcion": "Clarete",
     "precio": 29000,
@@ -1074,7 +1082,7 @@
    },
    {
     "id": "mikron-rose",
-    "categoria": "vinos",
+    "categoria": "rosados",
     "nombre": "Mikron",
     "descripcion": "Rosé",
     "precio": 32700,
@@ -1083,7 +1091,7 @@
    },
    {
     "id": "turbio-pinkgiovese",
-    "categoria": "vinos",
+    "categoria": "rosados",
     "nombre": "Turbio",
     "descripcion": "Pinkgiovese",
     "precio": 32800,
@@ -1092,7 +1100,7 @@
    },
    {
     "id": "montfleury-pinot-rosado",
-    "categoria": "vinos",
+    "categoria": "rosados",
     "nombre": "Montfleury",
     "descripcion": "Pinot rosado",
     "precio": 38800,
@@ -1101,7 +1109,7 @@
    },
    {
     "id": "carrascal-chardonnay",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Carrascal",
     "descripcion": "Chardonnay",
     "precio": 26000,
@@ -1110,7 +1118,7 @@
    },
    {
     "id": "jijiji-chenin-blanc",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Jijiji",
     "descripcion": "Chenin blanc",
     "precio": 29000,
@@ -1119,7 +1127,7 @@
    },
    {
     "id": "mikron-torrontes",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Mikron",
     "descripcion": "Torrontés",
     "precio": 32700,
@@ -1128,7 +1136,7 @@
    },
    {
     "id": "turbio-gibi",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Turbio",
     "descripcion": "Gibi",
     "precio": 32700,
@@ -1137,7 +1145,7 @@
    },
    {
     "id": "montfleury-chardonnay",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Montfleury",
     "descripcion": "Chardonnay",
     "precio": 38800,
@@ -1146,7 +1154,7 @@
    },
    {
     "id": "navira-blanco-dulce",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Navira",
     "descripcion": "Blanco dulce",
     "precio": 25000,
@@ -1155,7 +1163,7 @@
    },
    {
     "id": "balsa-de-piedra-semillon",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Balsa de Piedra",
     "descripcion": "Semillón",
     "precio": 34000,
@@ -1164,7 +1172,7 @@
    },
    {
     "id": "turbio-naranjo",
-    "categoria": "vinos",
+    "categoria": "blancos",
     "nombre": "Turbio",
     "descripcion": "Naranjo",
     "precio": 32700,
@@ -1203,5 +1211,6 @@
  "textos": {
   "reservaLista": "¡Mesa pedida! Nos vemos en Lady",
   "reservaListaSub": "{personas} · {dia} a las {hora}. Te confirmamos por WhatsApp."
- }
+ },
+ "demoVersion": "2"
 }
