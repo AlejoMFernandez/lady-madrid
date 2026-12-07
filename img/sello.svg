@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#A3262A"/><circle cx="100" cy="100" r="92" fill="none" stroke="#EFE9D9" stroke-width="3"/><g fill="#EFE9D9" style="font-family:League Spartan,sans-serif">
+      <path id="arcoArriba" d="M30,100 a70,70 0 1,1 140,0" fill="none"/>
+      <path id="arcoAbajo" d="M38,104 a62,62 0 0,0 124,0" fill="none"/>
+      <text font-family="League Spartan" font-weight="800" font-size="25" letter-spacing="3" fill="#EFE9D9"><textPath href="#arcoArriba" startOffset="50%" text-anchor="middle">LADY MADRID</textPath></text>
+      <text font-family="League Spartan" font-weight="700" font-size="17" letter-spacing="4" fill="#EFE9D9"><textPath href="#arcoAbajo" startOffset="50%" text-anchor="middle">BAR DE TAPAS</textPath></text>
+      <text x="100" y="122" text-anchor="middle" font-family="League Spartan" font-weight="900" font-size="58" fill="#EFE9D9">LM</text>
+    </g></svg>

@@ -1,0 +1,1207 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "lady-madrid",
+ "nombre": "Lady Madrid",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491123423603",
+ "instagram": "ladymadridbar",
+ "prefijoPedido": "LM",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.png",
+  "logoPanel": "img/logo-claro.png",
+  "favicon": "img/favicon.png",
+  "logoClaro": "img/logo-claro.png",
+  "isotipo": "img/logo.png",
+  "colores": {
+   "fondo": "#EFE9D9",
+   "superficie": "#FBF7EE",
+   "texto": "#2B2826",
+   "primario": "#A3262A",
+   "acento": "#D6B27A",
+   "borde": "#D8CFBC"
+  },
+  "fuentes": {
+   "titulos": "'League Spartan', sans-serif",
+   "texto": "'DM Sans', sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "suave",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": false,
+  "reservas": true,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "18:00",
+    "01:00"
+   ]
+  ],
+  "mar": [
+   [
+    "18:00",
+    "01:00"
+   ]
+  ],
+  "mie": [
+   [
+    "18:00",
+    "01:00"
+   ]
+  ],
+  "jue": [
+   [
+    "18:00",
+    "01:00"
+   ]
+  ],
+  "vie": [
+   [
+    "12:00",
+    "02:00"
+   ]
+  ],
+  "sab": [
+   [
+    "12:00",
+    "02:00"
+   ]
+  ],
+  "dom": [
+   [
+    "12:00",
+    "02:00"
+   ]
+  ]
+ },
+ "reservas": {
+  "intervaloMin": 30,
+  "duracionMin": 90,
+  "capacidad": 40,
+  "maxPersonas": 12,
+  "anticipacionMin": 60,
+  "diasAdelante": 30,
+  "ultimoTurnoMin": 90,
+  "cerrados": []
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "torres",
+    "nombre": "Torres de tapas",
+    "bajada": "Comen 2, pican 3"
+   },
+   {
+    "id": "tapas",
+    "nombre": "Tapas"
+   },
+   {
+    "id": "pintxos",
+    "nombre": "Pintxos",
+    "bajada": "2 unidades / 4 unidades"
+   },
+   {
+    "id": "quesos",
+    "nombre": "Club de quesos"
+   },
+   {
+    "id": "huevos",
+    "nombre": "Huevos rotos y tortillas"
+   },
+   {
+    "id": "principales",
+    "nombre": "Principales"
+   },
+   {
+    "id": "postres",
+    "nombre": "Postres"
+   },
+   {
+    "id": "cervezas",
+    "nombre": "Cervezas y tragos"
+   },
+   {
+    "id": "vinos",
+    "nombre": "Vinos"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Sin alcohol"
+   }
+  ],
+  "productos": [
+   {
+    "id": "torre-pereza",
+    "categoria": "torres",
+    "nombre": "Torre Pereza",
+    "descripcion": "Buñuelos de zanahoria, croquetas de espinaca, portobellos crunchy y ensaladilla rusa.",
+    "precio": 60000,
+    "foto": "img/t-portobellos.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "torre-leiva",
+    "categoria": "torres",
+    "nombre": "Torre Leiva",
+    "descripcion": "Pintxos Madrileño, pollo apanado, empanadas de carne braseada y gildas.",
+    "precio": 68000,
+    "foto": "img/t-empanadas.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "torre-madrid",
+    "categoria": "torres",
+    "nombre": "Torre Madrid",
+    "descripcion": "Pintxos Estrella y Madrileño, croquetas de jamón crudo y pollo apanado.",
+    "precio": 75000,
+    "foto": "img/t-croq-jamon.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "torre-pintxos",
+    "categoria": "torres",
+    "nombre": "Torre de Pintxos",
+    "descripcion": "Canalla, Chaka, Porteño y Delicado (16 pintxos).",
+    "precio": 70000,
+    "foto": "img/t-canalla.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "hummus",
+    "categoria": "tapas",
+    "nombre": "Hummus",
+    "descripcion": "Con pan de masa madre y bastones de zanahoria. Preguntá por la opción sin TACC.",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "gildas",
+    "categoria": "tapas",
+    "nombre": "Gildas",
+    "descripcion": "Clásica: aceituna, jamón crudo y pimiento en conserva. Veggie: aceituna, queso sazonado y pimiento.",
+    "precio": 17000,
+    "foto": "img/t-gildas.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "clasica",
+      "nombre": "Clásica",
+      "precio": 17000
+     },
+     {
+      "id": "veggie",
+      "nombre": "Veggie",
+      "precio": 17000
+     }
+    ]
+   },
+   {
+    "id": "patatas",
+    "categoria": "tapas",
+    "nombre": "Patatas alioli o bravas",
+    "descripcion": "Con alioli de ajo o salsa picante para acompañar.",
+    "precio": 16000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "alioli",
+      "nombre": "Alioli",
+      "precio": 16000
+     },
+     {
+      "id": "bravas",
+      "nombre": "Bravas",
+      "precio": 16000
+     }
+    ]
+   },
+   {
+    "id": "pollo",
+    "categoria": "tapas",
+    "nombre": "Pollo apanado",
+    "descripcion": "Crujiente, con salsa barbacoa casera.",
+    "precio": 22000,
+    "foto": "img/t-pollo.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "bunuelos",
+    "categoria": "tapas",
+    "nombre": "Buñuelos",
+    "descripcion": "De zanahoria, con limón y salsa griega para acompañar.",
+    "precio": 16000,
+    "foto": "img/t-bunuelos.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "croquetas",
+    "categoria": "tapas",
+    "nombre": "Croquetas",
+    "descripcion": "Jamón crudo con salsa de tomates asados, o espinaca con salsa griega.",
+    "precio": 19000,
+    "foto": "img/t-croq-jamon.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "jamon",
+      "nombre": "Jamón crudo",
+      "precio": 19000
+     },
+     {
+      "id": "espinaca",
+      "nombre": "Espinaca",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "portobellos",
+    "categoria": "tapas",
+    "nombre": "Portobellos crunchy",
+    "descripcion": "Rebozados, con salsa de queso azul.",
+    "precio": 22000,
+    "foto": "img/t-portobellos.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "rabas",
+    "categoria": "tapas",
+    "nombre": "Rabas",
+    "descripcion": "A la romana, con alioli.",
+    "precio": 27000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gambas",
+    "categoria": "tapas",
+    "nombre": "Gambas al ajillo",
+    "descripcion": "Langostinos, ajo y aceite de oliva.",
+    "precio": 31000,
+    "foto": "img/h-gambas-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "empanadas",
+    "categoria": "tapas",
+    "nombre": "Empanadas",
+    "descripcion": "Carne braseada, española, o queso, cebolla y portobellos.",
+    "precio": 16000,
+    "foto": "img/t-empanadas.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "media",
+      "nombre": "Media tapa (2 u)",
+      "precio": 16000
+     },
+     {
+      "id": "tapa",
+      "nombre": "Tapa (4 u)",
+      "precio": 22000
+     }
+    ]
+   },
+   {
+    "id": "ensaladilla",
+    "categoria": "tapas",
+    "nombre": "Ensaladilla rusa",
+    "descripcion": "Papa, zanahoria, arvejas, huevo y mayonesa.",
+    "precio": 14000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pintxo-madrileno",
+    "categoria": "pintxos",
+    "nombre": "Madrileño",
+    "descripcion": "Jamón crudo con ralladura de tomates frescos y un toque de aceite de oliva.",
+    "precio": 13000,
+    "foto": "img/t-madrileno.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-vasco",
+    "categoria": "pintxos",
+    "nombre": "Vasco",
+    "descripcion": "Morcilla a la plancha con queso fundido, cebolla confitada y nuez.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-fresco",
+    "categoria": "pintxos",
+    "nombre": "Fresco",
+    "descripcion": "Guacamole cremoso, tomates confitados, cilantro fresco y semillas de sésamo.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-porteno",
+    "categoria": "pintxos",
+    "nombre": "Porteño",
+    "descripcion": "Carne desmechada bien jugosa, queso fundido, barbacoa ahumada y perejil fresco.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-chaka",
+    "categoria": "pintxos",
+    "nombre": "Chaka",
+    "descripcion": "Langostino crujiente sobre surimi cremoso de mayonesa, cebolla en tiras y ralladura de limón.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-canalla",
+    "categoria": "pintxos",
+    "nombre": "Canalla",
+    "descripcion": "Stracciatella cremosa, chorizo colorado salteado, pimientos, miel levemente picante y aceite de oliva.",
+    "precio": 13000,
+    "foto": "img/t-canalla.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-delicado",
+    "categoria": "pintxos",
+    "nombre": "Delicado",
+    "descripcion": "Camembert, cebolla confitada y miel de orégano.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "pintxo-estrella",
+    "categoria": "pintxos",
+    "nombre": "Estrella",
+    "descripcion": "Tortilla de papa jugosa, bien española, con alioli y una lluvia de salsa de pimientos.",
+    "precio": 13000,
+    "foto": "img/t-tortilla.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "2u",
+      "nombre": "2 unidades",
+      "precio": 13000
+     },
+     {
+      "id": "4u",
+      "nombre": "4 unidades",
+      "precio": 19000
+     }
+    ]
+   },
+   {
+    "id": "brie",
+    "categoria": "quesos",
+    "nombre": "Brie rebozado",
+    "descripcion": "Con miel, nueces y pan de masa madre.",
+    "precio": 26000,
+    "foto": "img/h-brie-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "camembert",
+    "categoria": "quesos",
+    "nombre": "Camembert braseado",
+    "descripcion": "Con mermelada casera de frutos rojos, menta y pan de masa madre.",
+    "precio": 29000,
+    "foto": "img/h-camembert-720.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "burrata",
+    "categoria": "quesos",
+    "nombre": "Burrata",
+    "descripcion": "Tomate rallado, jamón crudo y pimientos asados, con un buen chorro de aceite de oliva.",
+    "precio": 27000,
+    "foto": "img/h-burrata-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "huevos-rotos",
+    "categoria": "huevos",
+    "nombre": "Huevos rotos",
+    "descripcion": "Patatas y huevos fritos, con jamón crudo, portobellos o gambas.",
+    "precio": 21000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "jamon",
+      "nombre": "Con jamón crudo",
+      "precio": 21000
+     },
+     {
+      "id": "portobellos",
+      "nombre": "Con portobellos",
+      "precio": 21000
+     },
+     {
+      "id": "gambas",
+      "nombre": "Con gambas",
+      "precio": 21000
+     }
+    ]
+   },
+   {
+    "id": "tortilla-simple",
+    "categoria": "huevos",
+    "nombre": "Tortilla simple",
+    "descripcion": "Clásica, con cebolla o española.",
+    "precio": 24000,
+    "foto": "img/t-tortilla.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "clasica",
+      "nombre": "Clásica",
+      "precio": 24000
+     },
+     {
+      "id": "cebolla",
+      "nombre": "Con cebolla",
+      "precio": 24000
+     },
+     {
+      "id": "espanola",
+      "nombre": "Española",
+      "precio": 24000
+     }
+    ]
+   },
+   {
+    "id": "tortilla-rellena",
+    "categoria": "huevos",
+    "nombre": "Tortilla rellena",
+    "descripcion": "Queso y cebolla, queso azul, o queso y portobellos.",
+    "precio": 28000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "queso-cebolla",
+      "nombre": "Queso y cebolla",
+      "precio": 28000
+     },
+     {
+      "id": "queso-azul",
+      "nombre": "Queso azul",
+      "precio": 28000
+     },
+     {
+      "id": "queso-portobellos",
+      "nombre": "Queso y portobellos",
+      "precio": 28000
+     }
+    ]
+   },
+   {
+    "id": "cachopo",
+    "categoria": "principales",
+    "nombre": "Cachopo",
+    "descripcion": "De carne, jamón crudo, morrón y queso: la milanesa española, con guarnición. También en versión XL para compartir.",
+    "precio": 32000,
+    "foto": "img/h-cachopo-720.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "individual",
+      "nombre": "Individual",
+      "precio": 32000
+     },
+     {
+      "id": "xl",
+      "nombre": "XL para compartir",
+      "precio": 55000
+     }
+    ]
+   },
+   {
+    "id": "cazuela",
+    "categoria": "principales",
+    "nombre": "Cazuela de mariscos",
+    "descripcion": "Mariscos en su salsa, con ajo, vino blanco y pimentón.",
+    "precio": 34000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "paella",
+    "categoria": "principales",
+    "nombre": "Paella XL",
+    "descripcion": "Para compartir: nuestra versión del clásico, con azafrán, vegetales y mariscos.",
+    "precio": 62000,
+    "foto": "img/h-paella-720.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "milanesa",
+    "categoria": "principales",
+    "nombre": "Milanesa con guarnición",
+    "descripcion": "Napolitana o clásica, de suprema o de ternera, con papas, puré o ensalada.",
+    "precio": 29000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pechuga",
+    "categoria": "principales",
+    "nombre": "Pechuga a la plancha",
+    "descripcion": "Con portobellos al ajillo y guarnición.",
+    "precio": 27000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pastel",
+    "categoria": "principales",
+    "nombre": "Pastel de papas",
+    "descripcion": "Carne desmenuzada, puré de papa y queso gratinado, en cazuelita.",
+    "precio": 26000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "mousse",
+    "categoria": "postres",
+    "nombre": "Mousse de chocolate",
+    "descripcion": "Con crocante de maní.",
+    "precio": 15000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "crema-catalana",
+    "categoria": "postres",
+    "nombre": "Crema catalana",
+    "descripcion": "",
+    "precio": 15000,
+    "foto": "img/h-crema-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "torta-vasca",
+    "categoria": "postres",
+    "nombre": "Torta vasca",
+    "descripcion": "",
+    "precio": 18000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "flan",
+    "categoria": "postres",
+    "nombre": "Flan con dulce de leche",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "stella",
+    "categoria": "cervezas",
+    "nombre": "Stella Artois",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "cana",
+      "nombre": "Caña",
+      "precio": 6000
+     },
+     {
+      "id": "pinta",
+      "nombre": "Pinta",
+      "precio": 8000
+     }
+    ]
+   },
+   {
+    "id": "patagonia",
+    "categoria": "cervezas",
+    "nombre": "Patagonia IPA / Amber",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "cana",
+      "nombre": "Caña",
+      "precio": 7000
+     },
+     {
+      "id": "pinta",
+      "nombre": "Pinta",
+      "precio": 9000
+     }
+    ]
+   },
+   {
+    "id": "sarita",
+    "categoria": "cervezas",
+    "nombre": "Sarita (Clarita)",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tinto-verano",
+    "categoria": "cervezas",
+    "nombre": "Tinto de verano",
+    "descripcion": "",
+    "precio": 10000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "blanco-verano",
+    "categoria": "cervezas",
+    "nombre": "Blanco de verano",
+    "descripcion": "",
+    "precio": 11000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "vermouth",
+    "categoria": "cervezas",
+    "nombre": "Vermouth",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "vermut-blanco",
+    "categoria": "cervezas",
+    "nombre": "Vermut blanco",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "americano",
+    "categoria": "cervezas",
+    "nombre": "Americano",
+    "descripcion": "Vermut, Campari y soda.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "campari",
+    "categoria": "cervezas",
+    "nombre": "Campari con naranja",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cynar",
+    "categoria": "cervezas",
+    "nombre": "Cynar",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "fernet",
+    "categoria": "cervezas",
+    "nombre": "Fernet Branca",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "ron",
+    "categoria": "cervezas",
+    "nombre": "Ron",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cuba",
+    "categoria": "cervezas",
+    "nombre": "Cuba libre",
+    "descripcion": "",
+    "precio": 11000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gin",
+    "categoria": "cervezas",
+    "nombre": "Gin Enebro",
+    "descripcion": "",
+    "precio": 11000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gin-frutos",
+    "categoria": "cervezas",
+    "nombre": "Gin Enebro con frutos rojos",
+    "descripcion": "",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "aperol",
+    "categoria": "cervezas",
+    "nombre": "Aperol spritz",
+    "descripcion": "",
+    "precio": 11000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "ramazzotti",
+    "categoria": "cervezas",
+    "nombre": "Ramazzotti spritz",
+    "descripcion": "",
+    "precio": 11000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "whisky",
+    "categoria": "cervezas",
+    "nombre": "Whisky",
+    "descripcion": "",
+    "precio": 14000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "negroni",
+    "categoria": "cervezas",
+    "nombre": "Negroni",
+    "descripcion": "",
+    "precio": 14000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "clarimocho",
+    "categoria": "cervezas",
+    "nombre": "Clarimocho",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "caipirinha",
+    "categoria": "cervezas",
+    "nombre": "Caipirinha",
+    "descripcion": "",
+    "precio": 14000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "sidra",
+    "categoria": "cervezas",
+    "nombre": "Sidra (botella)",
+    "descripcion": "",
+    "precio": 26000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "copa",
+    "categoria": "vinos",
+    "nombre": "Copa de vino",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "carrascal-malbec",
+    "categoria": "vinos",
+    "nombre": "Carrascal",
+    "descripcion": "Malbec",
+    "precio": 26000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "serbal-pinot",
+    "categoria": "vinos",
+    "nombre": "Serbal",
+    "descripcion": "Pinot",
+    "precio": 27500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "zorzal-cabernet-sauvignon",
+    "categoria": "vinos",
+    "nombre": "Zorzal",
+    "descripcion": "Cabernet Sauvignon",
+    "precio": 28000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "turbio-pinot",
+    "categoria": "vinos",
+    "nombre": "Turbio",
+    "descripcion": "Pinot",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "turbio-garnacha",
+    "categoria": "vinos",
+    "nombre": "Turbio",
+    "descripcion": "Garnacha",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "mikron-malbec",
+    "categoria": "vinos",
+    "nombre": "Mikron",
+    "descripcion": "Malbec",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "mikron-criolla",
+    "categoria": "vinos",
+    "nombre": "Mikron",
+    "descripcion": "Criolla",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "punta-de-flechas-malbec",
+    "categoria": "vinos",
+    "nombre": "Punta de Flechas",
+    "descripcion": "Malbec",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "yanai-malbec-garnacha",
+    "categoria": "vinos",
+    "nombre": "Yanai",
+    "descripcion": "Malbec / Garnacha",
+    "precio": 45000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "punta-de-flechas-rosado",
+    "categoria": "vinos",
+    "nombre": "Punta de Flechas",
+    "descripcion": "Rosado",
+    "precio": 27900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "indama-rosado-exotico",
+    "categoria": "vinos",
+    "nombre": "Indama",
+    "descripcion": "Rosado exótico",
+    "precio": 28000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "jijiji-clarete",
+    "categoria": "vinos",
+    "nombre": "Jijiji",
+    "descripcion": "Clarete",
+    "precio": 29000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "mikron-rose",
+    "categoria": "vinos",
+    "nombre": "Mikron",
+    "descripcion": "Rosé",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "turbio-pinkgiovese",
+    "categoria": "vinos",
+    "nombre": "Turbio",
+    "descripcion": "Pinkgiovese",
+    "precio": 32800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "montfleury-pinot-rosado",
+    "categoria": "vinos",
+    "nombre": "Montfleury",
+    "descripcion": "Pinot rosado",
+    "precio": 38800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "carrascal-chardonnay",
+    "categoria": "vinos",
+    "nombre": "Carrascal",
+    "descripcion": "Chardonnay",
+    "precio": 26000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "jijiji-chenin-blanc",
+    "categoria": "vinos",
+    "nombre": "Jijiji",
+    "descripcion": "Chenin blanc",
+    "precio": 29000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "mikron-torrontes",
+    "categoria": "vinos",
+    "nombre": "Mikron",
+    "descripcion": "Torrontés",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "turbio-gibi",
+    "categoria": "vinos",
+    "nombre": "Turbio",
+    "descripcion": "Gibi",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "montfleury-chardonnay",
+    "categoria": "vinos",
+    "nombre": "Montfleury",
+    "descripcion": "Chardonnay",
+    "precio": 38800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "navira-blanco-dulce",
+    "categoria": "vinos",
+    "nombre": "Navira",
+    "descripcion": "Blanco dulce",
+    "precio": 25000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "balsa-de-piedra-semillon",
+    "categoria": "vinos",
+    "nombre": "Balsa de Piedra",
+    "descripcion": "Semillón",
+    "precio": 34000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "turbio-naranjo",
+    "categoria": "vinos",
+    "nombre": "Turbio",
+    "descripcion": "Naranjo",
+    "precio": 32700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas",
+    "nombre": "Agua Eco de los Andes",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "limonada",
+    "categoria": "bebidas",
+    "nombre": "Limonada",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "",
+    "etiquetas": []
+   }
+  ]
+ },
+ "textos": {
+  "reservaLista": "¡Mesa pedida! Nos vemos en Lady",
+  "reservaListaSub": "{personas} · {dia} a las {hora}. Te confirmamos por WhatsApp."
+ }
+}
