@@ -371,7 +371,7 @@ html.en-hero .kit-demo-pill,html.en-torre .kit-demo-pill,html.pop-abierto .kit-d
 
 @media (min-width:900px){.ficha{width:400px;height:170px;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 40px 14px 14px}.ficha__foto{width:104px;height:104px}.ficha__n{font-size:20px}.ficha__d{font-size:15px}}
 /* torre en pantallas bajas */
-@media (min-width:900px){.torre{padding-block:clamp(36px,6vh,100px)}.torre__wrap{width:min(100%,calc((min(100svh,960px) - 150px) * .6818))}}
+@media (min-width:900px){.torre{padding-block:clamp(36px,6vh,100px)}.torre__wrap{width:min(100%,calc((min(100svh,960px) - 200px) * .6818))}}
 @media (max-width:899px){.invita{left:0;right:auto;top:3%;transform:rotate(-6deg)}}
 /* fijos según la sección */
 html.en-torre .reservar-fijo,html.en-pie .reservar-fijo,html.en-pie .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(140%)}
@@ -388,4 +388,4 @@ html.en-rojo-arriba .palillo-nav__flag{background:var(--servilleta);color:var(--
 .kit-pop--resv .kit-pop__head h2,.kit-pop--resv .kit-pop__title{font-family:var(--s)!important;font-weight:400!important;color:var(--rojo);font-size:34px!important;text-transform:none!important;letter-spacing:0!important}
 /* carta: foto vacía con la mano del afiche */
 .carta__marco .mano-vacia{display:none}
-@media (min-width:1000px){.carta__marco{position:relative}.carta__marco:not(.con) .mano-vacia{display:block;position:absolute;inset:14px;width:auto;height:auto;background:#f6f1e6;border-radius:50%;padding:16% 18% 10%;color:var(--rojo)}}
+@media (min-width:1000px){.carta__marco{position:relative}.carta__marco:not(.con) .mano-vacia{display:block;position:absolute;top:14px;left:14px;width:calc(100% - 28px);height:calc(100% - 28px);box-sizing:border-box;background:#f6f1e6;border-radius:50%;padding:18%;color:var(--rojo);overflow:visible}}

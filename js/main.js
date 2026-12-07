@@ -203,7 +203,7 @@
     estadoPasos();
     alinearCarta();
   }));
-  function alinearCarta() { const tabs = $('.kit-tabs', carta); if (!tabs) return; const top = (innerWidth >= 1000 ? $('.carta__cuerpo') : tabs).getBoundingClientRect().top - (innerWidth >= 1000 ? 24 : 12); if (Math.abs(top) > 8) scrollBy({ top, behavior: 'smooth' }); }
+  function alinearCarta() { const tabs = $('.kit-tabs', carta); if (!tabs) return; const top = (innerWidth >= 1000 ? $('.carta__cuerpo') : tabs).getBoundingClientRect().top - (innerWidth >= 1000 ? 24 : 78); if (Math.abs(top) > 8) scrollBy({ top, behavior: 'smooth' }); }
   let anchoPrev = innerWidth; addEventListener('resize', () => { if (innerWidth !== anchoPrev) { anchoPrev = innerWidth; fijarAlto(); pintarHoja(); estadoPasos(); } });
   carta.addEventListener('click', e => { if (e.target.closest('.kit-tab')) { hoja = 0; setTimeout(() => { pintarHoja(); estadoPasos(); }, 0); fotoVacia(); } });
   document.addEventListener('kit:carta', () => { hoja = 0; document.fonts.ready.then(() => { fijarAlto(); pintarHoja(); estadoPasos(); }); fotoVacia(); });

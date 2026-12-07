@@ -20,7 +20,7 @@
   import { initAdmin } from '../kit/admin/admin.js?v=1';
   import { cargarConfig } from '../kit/kit.js?v=1';
   import { createStore } from '../kit/store/index.js?v=1';
-  import { sembrar } from '../js/semilla.js?v=1';
+  import { sembrar } from '../js/semilla.js?v=3';
   try { const { config } = await cargarConfig('../cliente.json'); await sembrar(await createStore(config), config); } catch (e) { console.warn(e); }
   initAdmin({ config: '../cliente.json', sitio: '../' });
 </script>
